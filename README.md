@@ -13,9 +13,12 @@
 - Support payments, government loans and interest, year by year
 - The approved budget, and a page to try changes to it
 - Save a picture card, download every figure, share a link to exactly what you see
+- What changed against the year before, and a feed of new figures
+- Opens without a connection
 - Updates itself daily, and keeps the old figures if the source looks wrong
 
 ![Ten years](shots/years.png)
+![What changed against the year before](shots/changed.png)
 ![Approved budget](shots/plan.png)
 ![Ministries](shots/ministries.png)
 ![Loans](shots/loans.png)

@@ -2,6 +2,8 @@
 
 **Where public money goes.** Bahrain government income, spending, ministries, loans and budget, ten years of it, from the official open data. English and Arabic.
 
+**Live:** [dakhl.abdulrahmanbh.com](https://dakhl.abdulrahmanbh.com)
+
 ![One year: money in, money out and the gap](shots/year.png)
 
 - Every year from 2015 to the latest final account, with 7 income lines and 8 spending lines

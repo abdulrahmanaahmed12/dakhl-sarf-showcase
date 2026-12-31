@@ -15,7 +15,7 @@
 - Save a picture card, download every figure, share a link to exactly what you see
 - What changed against the year before, and a feed of new figures
 - Opens without a connection
-- Updates itself daily, and keeps the old figures if the source looks wrong
+- Set to check the source daily; if the source looks wrong, the old figures stay
 
 ![Ten years](shots/years.png)
 ![What changed against the year before](shots/changed.png)
@@ -25,6 +25,6 @@
 ![Try a change](shots/try.png)
 <img src="shots/phone-ar.png" width="390" alt="Arabic on a phone">
 
-An independent project, not a government website.
+An independent project. Source: the final account of the Ministry of Finance and National Economy and official open data. Data updated 31 December 2026.
 
 Built with plain HTML, CSS and JavaScript, a Python data check, and GitHub Actions on Cloudflare.

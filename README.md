@@ -1,8 +1,8 @@
-# Dakhl & Sarf
+# Mizaniyatna · ميزانيتنا
 
-**Where public money goes.** Bahrain government income, spending, ministries, loans and budget, ten years of it, from the official open data. English and Arabic.
+**Government revenue and spending, in numbers.** Bahrain government income, spending, ministries, loans and budget, ten years of it, from the official open data. English and Arabic.
 
-**Live:** [dakhl.abdulrahmanbh.com](https://dakhl.abdulrahmanbh.com)
+**Live:** [mizaniyatna.abdulrahmanbh.com](https://mizaniyatna.abdulrahmanbh.com)
 
 ![One year: money in, money out and the gap](shots/year.png)
 
@@ -21,5 +21,7 @@
 ![Loans](shots/loans.png)
 ![Try a change](shots/try.png)
 <img src="shots/phone-ar.png" width="390" alt="Arabic on a phone">
+
+An independent project, not a government website.
 
 Built with plain HTML, CSS and JavaScript, a Python data check, and GitHub Actions on Cloudflare.

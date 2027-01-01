@@ -25,6 +25,6 @@
 ![Try a change](shots/try.png)
 <img src="shots/phone-ar.png" width="390" alt="Arabic on a phone">
 
-An independent project. Source: the final account of the Ministry of Finance and National Economy and official open data. Data updated 31 December 2026.
+An independent project. Source: the final account of the Ministry of Finance and National Economy and official open data. The site shows the date of the last check.
 
 Built with plain HTML, CSS and JavaScript, a Python data check, and GitHub Actions on Cloudflare.
